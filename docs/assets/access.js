@@ -259,7 +259,7 @@ function runDecryptionTelemetry(iterationsCount) {
   const reduceMotion =
     typeof window.matchMedia === 'function' &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const durationMs = reduceMotion ? 900 : DECRYPT_ANIM_MS;
+  const durationMs = reduceMotion ? 1500 : DECRYPT_ANIM_MS;
 
   const targets = [
     {
@@ -462,15 +462,15 @@ function renderRevealedDossier(payload) {
 
   const dressCard = payload.dressNote
     ? el('article', { className: 'panel reveal-enter' }, [
-        el('p', {
-          className: 'info-block__kicker',
-          textContent: 'RECOMENDACIÓN',
-        }),
-        el('p', {
-          className: 'info-block__sub',
-          textContent: payload.dressNote,
-        }),
-      ])
+      el('p', {
+        className: 'info-block__kicker',
+        textContent: 'RECOMENDACIÓN',
+      }),
+      el('p', {
+        className: 'info-block__sub',
+        textContent: payload.dressNote,
+      }),
+    ])
     : null;
 
   const resetRow = el('div', { className: 'stack' }, [
