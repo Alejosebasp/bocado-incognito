@@ -13,7 +13,7 @@ const VAULT_URL = './data/vault.enc.json';
 const DECRYPT_ANIM_MS = 1700;
 const SCRAMBLE_CHARS = '0123456789ABCDEFGHJKLMNPQRSTUVWXYZ#%*+';
 const DEFAULT_EASTER_EGG =
-  'Buen intento. La curiosidad es el mejor ingrediente en esta mesa. Alquimia y Memoria te espera.';
+  'Buen intento. La curiosidad es el mejor ingrediente en esta mesa. El Simulacro Navideño 2026 te espera.';
 
 const stageEl = document.getElementById('access-stage');
 
@@ -75,7 +75,7 @@ function emitConsoleEasterEgg(vault) {
       : DEFAULT_EASTER_EGG;
 
   console.log(
-    '%c BOCADO INCÓGNITO // ALQUIMIA Y MEMORIA %c\n%s',
+    '%c BOCADO INCÓGNITO // SIMULACRO NAVIDEÑO 2026 %c\n%s',
     'background:#111111;color:#D4AF37;border:1px solid #D4AF37;padding:4px 8px;font-family:monospace;font-weight:bold;',
     'color:#A79E8F;font-family:monospace;font-size:12px;line-height:1.6;',
     message
@@ -139,7 +139,7 @@ function buildCryptoWarningBanner() {
     el('p', {
       className: 'notice__body',
       textContent:
-        'Tu navegador no habilitó Web Crypto API (crypto.subtle) en este origen. Abre esta página mediante HTTPS (GitHub Pages) o localhost para descifrar las coordenadas.',
+        'Tu navegador no habilitó Web Crypto API (crypto.subtle) en este origen. Abre esta página mediante HTTPS para descifrar las coordenadas.',
     }),
   ]);
 }
@@ -215,11 +215,11 @@ function renderEntryForm({ errorMessage = '', prefill = '' } = {}) {
   const cardEl = el('article', { className: 'panel panel--accent' }, [
     el('p', {
       className: 'panel__eyebrow',
-      textContent: 'ACCESO CIFRADO · EDICIÓN 00 · T - 48 HORAS',
+      textContent: 'ACCESO CIFRADO · EDICIÓN 00',
     }),
     el('h2', {
       className: 'panel__heading',
-      textContent: 'Desclasificación de Coordenadas',
+      textContent: 'Descifrado de Coordenadas',
     }),
     el('p', {
       className: 'panel__lead',
@@ -259,7 +259,7 @@ function runDecryptionTelemetry(iterationsCount) {
   const reduceMotion =
     typeof window.matchMedia === 'function' &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const durationMs = reduceMotion ? 700 : DECRYPT_ANIM_MS;
+  const durationMs = reduceMotion ? 900 : DECRYPT_ANIM_MS;
 
   const targets = [
     {
@@ -276,7 +276,7 @@ function runDecryptionTelemetry(iterationsCount) {
     },
     {
       label: 'EXPEDIENTE DEL ENCUENTRO',
-      text: 'COORDENADAS Y PASSPHRASE LISTOS',
+      text: 'COORDENADAS DEL ENCUENTRO LISTAS',
       startAt: 0.55,
       endAt: 1.0,
     },
@@ -460,24 +460,18 @@ function renderRevealedDossier(payload) {
     ]),
   ]);
 
-  const passphraseCard = el('article', { className: 'panel panel--accent reveal-enter' }, [
-    el('div', { className: 'passphrase-box' }, [
-      el('p', {
-        className: 'info-block__kicker',
-        textContent: 'PASSPHRASE DE PUERTA',
-      }),
-      el('p', {
-        className: 'passphrase-box__value',
-        textContent: payload.passphrase ? `«${payload.passphrase}»` : '',
-      }),
-    ]),
-    payload.dressNote
-      ? el('p', {
+  const dressCard = payload.dressNote
+    ? el('article', { className: 'panel reveal-enter' }, [
+        el('p', {
+          className: 'info-block__kicker',
+          textContent: 'RECOMENDACIÓN',
+        }),
+        el('p', {
           className: 'info-block__sub',
           textContent: payload.dressNote,
-        })
-      : null,
-  ]);
+        }),
+      ])
+    : null;
 
   const resetRow = el('div', { className: 'stack' }, [
     el('button', {
@@ -489,13 +483,11 @@ function renderRevealedDossier(payload) {
   ]);
 
   stageEl.replaceChildren(
-    el('div', { className: 'stack' }, [
-      greetingCard,
-      coordinatesCard,
-      scheduleCard,
-      passphraseCard,
-      resetRow,
-    ])
+    el(
+      'div',
+      { className: 'stack' },
+      [greetingCard, coordinatesCard, scheduleCard, dressCard, resetRow].filter(Boolean)
+    )
   );
 }
 
