@@ -259,7 +259,7 @@ function runDecryptionTelemetry(iterationsCount) {
   const reduceMotion =
     typeof window.matchMedia === 'function' &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const durationMs = reduceMotion ? 1500 : DECRYPT_ANIM_MS;
+  const durationMs = reduceMotion ? 3000 : DECRYPT_ANIM_MS;
 
   const targets = [
     {
@@ -363,31 +363,15 @@ function runDecryptionTelemetry(iterationsCount) {
 
 function renderRevealedDossier(payload) {
   const mapsUrl = sanitizeExternalUrl(payload.googleMapsUrl);
-  const wazeUrl = sanitizeExternalUrl(payload.wazeUrl);
-
-  const mapButtons = [];
-  if (mapsUrl) {
-    mapButtons.push(
-      el('a', {
+  const mapsButton = mapsUrl
+    ? el('a', {
         className: 'btn btn--primary',
         href: mapsUrl,
         target: '_blank',
         rel: 'noopener noreferrer',
         textContent: 'Abrir en Google Maps',
       })
-    );
-  }
-  if (wazeUrl) {
-    mapButtons.push(
-      el('a', {
-        className: 'btn btn--outline',
-        href: wazeUrl,
-        target: '_blank',
-        rel: 'noopener noreferrer',
-        textContent: 'Abrir en Waze',
-      })
-    );
-  }
+    : null;
 
   const greetingCard = el('article', { className: 'panel panel--accent reveal-enter' }, [
     el('div', { className: 'guest-header' }, [
@@ -424,7 +408,7 @@ function renderRevealedDossier(payload) {
           ? el('p', { className: 'info-block__sub', textContent: payload.city })
           : null,
       ]),
-      mapButtons.length > 0 ? el('div', { className: 'btn-grid' }, mapButtons) : null,
+      mapsButton,
     ]),
   ]);
 
@@ -460,19 +444,6 @@ function renderRevealedDossier(payload) {
     ]),
   ]);
 
-  const dressCard = payload.dressNote
-    ? el('article', { className: 'panel reveal-enter' }, [
-      el('p', {
-        className: 'info-block__kicker',
-        textContent: 'RECOMENDACIÓN',
-      }),
-      el('p', {
-        className: 'info-block__sub',
-        textContent: payload.dressNote,
-      }),
-    ])
-    : null;
-
   const resetRow = el('div', { className: 'stack' }, [
     el('button', {
       type: 'button',
@@ -486,7 +457,7 @@ function renderRevealedDossier(payload) {
     el(
       'div',
       { className: 'stack' },
-      [greetingCard, coordinatesCard, scheduleCard, dressCard, resetRow].filter(Boolean)
+      [greetingCard, coordinatesCard, scheduleCard, resetRow]
     )
   );
 }
