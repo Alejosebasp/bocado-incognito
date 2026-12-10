@@ -1,0 +1,108 @@
+{
+  "brand": "Bocado Incógnito",
+  "concept": "Alquimia y Memoria",
+  "edition": "Edición 00 · Génesis",
+  "menuVersion": "Ver. 1.0.3",
+  "eventDate": "12 · 12 · 2026",
+  "welcomeIntro": "Bienvenidos a la bóveda privada de la Edición 00 · Génesis. Quienes ocuparon los dieciséis cupos de esta mesa comunal el 12 de diciembre de 2026 aceptaron una cita sin coordenadas previas —reveladas apenas cuarenta y ocho horas antes— y, aun conociendo los borradores preliminares Ver. 1.0.1 y Ver. 1.0.2, confiaron en descubrir sobre el mantel esta compilación definitiva: el Menú Ver. 1.0.3. Este archivo consagra su lugar como Miembros Fundadores de Bocado Incógnito, los primeros cómplices de una cocina guiada por Alquimia y Memoria.",
+  "expedienteIntro": "Si los borradores Ver. 1.0.1 y Ver. 1.0.2 trazaron las primeras hipótesis de la velada, el Menú Ver. 1.0.3 constituye su compilación estable y desclasificada. Bajo el principio de Alquimia y Memoria, cada uno de los seis tiempos opera como un mensaje cifrado en temperatura, fase y aroma donde convergen la alta cocina colombiana contemporánea, la gastrofísica y la lógica silenciosa de la criptografía. Este expediente revela las fórmulas exactas y los fundamentos físico-químicos ejecutados en la noche inaugural de la Edición 00 · Génesis.",
+  "courses": [
+    {
+      "number": "01",
+      "category": "Bebida",
+      "title": "Atardecer Navideño",
+      "tagline": "Burbujeo de gulupa, rubíes de fresa y bruma aérea de hierbabuena.",
+      "narrative": "El primer acto abre el umbral sensorial como un ocaso decembrino en el trópico andino, afinando el paladar antes del recorrido. La efervescencia frutal de la gulupa, el estallido líquido de las esferificaciones de fresa y un aire etéreo de hierbabuena inauguran la noche bajo el signo de Alquimia y Memoria.",
+      "technique": "Soda artesanal de jarabe de gulupa coronada con esferificaciones directas de fresa y un aire ligero de hierbabuena.",
+      "scienceNote": "En la esferificación directa, el alginato sódico disuelto en el jugo de fresa reticula al contacto con un baño de calcio, formando por difusión iónica centrípeta una membrana elástica que encapsula un núcleo líquido. En superficie, la lecitina de soya estabiliza las interfases aire-líquido de la infusión de hierbabuena para generar un aire de espuma ligera y estable, mientras la carbonatación proyecta por vía retronasal los ésteres ácidos y aromáticos de la gulupa."
+    },
+    {
+      "number": "02",
+      "category": "Snack",
+      "title": "Tributo al Buñuelo",
+      "tagline": "La memoria crujiente del buñuelo cifrada en una seda láctea.",
+      "narrative": "En lugar de repetir la geometría tradicional de diciembre, se extrae su firma sonora y láctea: corteza dorada ultraligera y centro untuoso de salinidad amable. Un bocado único que demuestra cómo Alquimia y Memoria reconstruye un recuerdo cotidiano mediante un cambio de fase y textura.",
+      "technique": "Masa estilo tuile crujiente de buñuelo elaborada en sartén, acompañada de una namelaka salada de queso costeño emulsionada con glutamato monosódico (GMS), mantequilla y gelatina.",
+      "scienceNote": "La namelaka articula una emulsión grasa-acuosa donde los lípidos de la mantequilla y del queso costeño quedan suspendidos en una red de gelatina termorreversible que funde suavemente a temperatura bucal. El GMS establece una sinergia umami directa con las proteínas lácteas —caseína y su fracción soluble junto a la lactosa—, prolongando la salinidad curada del queso frente a la fractura crujiente del tuile."
+    },
+    {
+      "number": "03",
+      "category": "Frío",
+      "title": "Esferas de Navidad",
+      "tagline": "Cuatro códigos cromáticos para descifrar los cuatro gustos cardinales.",
+      "narrative": "Este tiempo propone un experimento sensorial a ciegas con cuatro esferificaciones de distintos colores, calibradas cada una hacia un sabor principal. Desprovistos de la textura sólida habitual, los comensales debieron leer cada esfera únicamente por su estallido líquido y su firma aromática.",
+      "technique": "Cuatro esferificaciones inversas grandes (15 g por esfera) obtenidas al sumergir núcleos líquidos ricos en calcio dentro de un baño de alginato sódico, formando una membrana externa continua sin gelificar el interior.",
+      "scienceNote": "Al invertir la dirección de la reacción respecto a las esferificaciones directas del primer tiempo, los iones de calcio migran desde el núcleo hacia el baño exterior de alginato y detienen la reticulación al extraer la pieza, preservando un interior líquido estable. Al suprimir la pista estructural esperada, la prueba a ciegas permite que el paladar cartografíe con nitidez acidez, dulzor, salinidad y amargor en el instante en que cede cada membrana.",
+      "revealItems": [
+        {
+          "color": "Esfera Verde",
+          "taste": "Ácida",
+          "ingredients": "Uva verde",
+          "note": "Acidez limpia y frutal de apertura gustativa.",
+          "swatch": "#4A7C59"
+        },
+        {
+          "color": "Esfera Roja",
+          "taste": "Dulce",
+          "ingredients": "Fresa",
+          "note": "Dulzor brillante de fruta madura revelado tras la ruptura de la membrana.",
+          "swatch": "#9E2A2B"
+        },
+        {
+          "color": "Esfera Blanca",
+          "taste": "Salada",
+          "ingredients": "Bechamel con cebollas y puerros caramelizados",
+          "note": "Salinidad cremosa y profundidad aromática nacida de la reacción de Maillard.",
+          "swatch": "#EDE6D6"
+        },
+        {
+          "color": "Esfera Amarilla",
+          "taste": "Amarga",
+          "ingredients": "Carambolo y café",
+          "note": "Amargor aromático colombiano con acento cítrico y final tostado.",
+          "swatch": "#C99A2E"
+        }
+      ]
+    },
+    {
+      "number": "04",
+      "category": "Caliente",
+      "title": "Oda Sabanera",
+      "tagline": "El ajiaco bogotano traducido a geometría térmica, velos y aceite herbal.",
+      "narrative": "Una deconstrucción del ajiaco bogotano desde la precisión térmica y cromática, donde cada elemento tradicional aparece en su expresión más nítida. En esta lectura de Alquimia y Memoria, el caldo de la sabana abandona la cazuela para superponer papa sabanera, puré denso de papa criolla con guascas, velo de aguacate, mazorca dulce, aceite de albahaca y polvo de alcaparras deshidratadas.",
+      "technique": "Papa sabanera en brunoise cocida en caldo de pollo y mantecada con un puré denso y elástico de papa criolla y guascas; servida con un velo de aguacate, puntos de puré de mazorca dulce, aceite de albahaca y polvo de alcaparras deshidratadas.",
+      "scienceNote": "El corte en brunoise uniforme sincroniza la hidratación del almidón en la papa sabanera, mientras la papa criolla aporta amilopectina para una emulsión densa y elástica que retiene los compuestos volátiles de las guascas. El velo de agar y carragenina crea una película termorreversible que protege el aguacate de la oxidación y cede al calor del plato; los compuestos liposolubles del aceite de albahaca aportan frescura aromática frente al contraste salino del polvo de alcaparras deshidratadas, obtenido por deshidratación osmótica y térmica."
+    },
+    {
+      "number": "05",
+      "category": "Fuerte",
+      "title": "Cena Navideña",
+      "tagline": "Veinticuatro horas a sesenta y cuatro grados para reescribir el asado.",
+      "narrative": "El plato principal reinventa el centro de la mesa decembrina desde el dominio exacto del tiempo y la temperatura. La bondiola de cerdo alcanza una terneza melosa bajo un glaseado profundo de demi glace, panela y clavos, equilibrado por la dulzura tostada de la batata asada y el pulso fresco del aceite de albahaca en clave de Alquimia y Memoria.",
+      "technique": "Bondiola de cerdo preparada en sous vide por 24 horas a 64 °C, glaseada en una reducción de salsa demi glace de carne, panela y clavos, servida con un puré de batata dulce asada y aceite de albahaca.",
+      "scienceNote": "Sostener exactamente 64 °C durante 24 horas en cocción sous vide desnaturaliza e hidroliza lentamente el colágeno intramuscular en gelatina sin provocar la contracción drástica ni la pérdida hídrica de las fibras musculares. La reducción de demi glace con panela concentra gelatina natural, aminoácidos de Maillard y azúcares caramelizados perfumados con el eugenol del clavo, mientras el asado previo de la batata dulce convierte sus almidones en maltosa y los aceites esenciales del aceite de albahaca limpian el paladar con notas herbales liposolubles."
+    },
+    {
+      "number": "06",
+      "category": "Postre",
+      "title": "Tutaina",
+      "tagline": "Natilla sedosa de panela y canela frente a la mora silvestre.",
+      "narrative": "El cierre evoca la calidez nocturna de las novenas en un diálogo de untuosidad, acidez frutal y memoria especiada. Galletas navideñas trituradas con mantequilla, namelaka de natilla de panela y canela y mora silvestre culminan el recorrido de Alquimia y Memoria junto a la entrega de la Credencial Génesis.",
+      "technique": "Base de galletas navideñas trituradas con mantequilla, crema namelaka de natilla sabor panela y canela y mermelada de mora silvestre.",
+      "scienceNote": "La crema namelaka equilibra su fase grasa y láctea para fundir con suavidad exactamente en la zona térmica bucal, liberando de manera progresiva las notas cálidas de la panela y la canela. Ese perfil lipídico y untuoso se equilibra mediante la acidez brillante y la red gelificada por pectina natural de la mermelada de mora silvestre, mientras la grasa recubierta en la galleta triturada con mantequilla preserva una textura friable de contraste mecánico."
+    }
+  ],
+  "founderPrivilege": {
+    "title": "Privilegio de Miembro Fundador · Edición 01",
+    "badge": "EARLY ACCESS · 48 HORAS",
+    "summary": "Como uno de los dieciséis Miembros Fundadores de la Edición 00 · Génesis, dispones de acceso privado 48 horas antes de la apertura pública de la Edición 01. Tu lugar en la próxima mesa comunal se valida directamente mediante el Hash SHA-256 impreso en tu Credencial Génesis.",
+    "details": [
+      "Acceso privado 48 horas antes del anuncio general de la Edición 01.",
+      "Validación directa mediante el Hash SHA-256 impreso en tu Credencial Génesis.",
+      "Prioridad de confirmación de cupo en la próxima mesa comunal de dieciséis comensales."
+    ]
+  },
+  "cardThankYou": "Gracias por acudir a una mesa sin mapa previo y acompañar la evolución hasta el Menú Ver. 1.0.3. Tu firma criptográfica queda ligada para siempre al origen de la Edición 00 · Génesis y a Alquimia y Memoria.",
+  "consoleEasterEgg": "Buen intento, observador. La curiosidad es el mejor ingrediente en la Edición 00 de Bocado Incógnito, pero aquí no encontrarás coordenadas ni claves en texto plano: todo el acceso está cifrado con AES-256-GCM. Nos vemos al otro lado del umbral.",
+  "whatsappTemplate": "Hola {{name}},\n\nA 48 horas de nuestra mesa del 12 de diciembre, activamos el *Protocolo de Desclasificación* de *Bocado Incógnito · Edición 00 (Génesis)*.\n\nPara revelar las coordenadas exactas, la frase de ingreso y los detalles finales de tu experiencia de *Alquimia y Memoria* para nuestra mesa de dieciséis comensales, abre el siguiente enlace e introduce nuestra palabra clave compartida:\n\nEnlace: {{accessUrl}}\nPalabra clave: {{sharedKeyword}}\n\nTe pedimos muy amablemente *PUNTUALIDAD ESTRICTA a las 7:00 PM*; el primer acto de la noche inicia a la hora en punto para los dieciséis asistentes por igual.\n\nNos vemos pronto.\n*Bocado Incógnito*"
+}

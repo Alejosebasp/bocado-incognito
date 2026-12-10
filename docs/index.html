@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <meta
+      name="description"
+      content="Bocado Incógnito · Alquimia y Memoria. Protocolo de desclasificación cifrado de cliente para Edición 00."
+    />
+    <title>Bocado Incógnito · Protocolo de Desclasificación · Edición 00</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      />
+    </noscript>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <main class="shell shell--narrow">
+      <header class="masthead">
+        <p class="masthead__kicker">PROTOCOLO DE DESCLASIFICACIÓN · EDICIÓN 00</p>
+        <h1 class="masthead__title">Bocado Incógnito</h1>
+        <p class="masthead__subtitle">Alquimia y Memoria</p>
+        <div class="masthead__rule" aria-hidden="true"></div>
+      </header>
+
+      <noscript>
+        <div class="notice notice--warning" role="alert">
+          <p class="notice__title">JavaScript Requerido</p>
+          <p class="notice__body">
+            Este protocolo descifra tus coordenadas localmente en tu dispositivo mediante Web Crypto
+            AES-GCM. Activa JavaScript para continuar.
+          </p>
+        </div>
+      </noscript>
+
+      <section id="access-stage" aria-live="polite"></section>
+
+      <footer class="site-footer">
+        <span>Cifrado cliente · AES-256-GCM + PBKDF2</span>
+        <a class="site-footer__link" href="./genesis/">Bóveda de Miembros Fundadores →</a>
+      </footer>
+    </main>
+
+    <script type="module" src="./assets/access.js"></script>
+  </body>
+</html>

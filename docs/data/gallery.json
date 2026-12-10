@@ -1,0 +1,10 @@
+{
+  "status": "pending",
+  "badge": "EN PROCESAMIENTO",
+  "title": "Galería de la Velada",
+  "pendingMessage": "Procesando archivos de la velada... disponible en 48h.",
+  "readyMessage": "Los registros visuales de la primera mesa ya están desclasificados.",
+  "galleryUrl": "",
+  "ctaLabel": "Abrir Galería de la Velada",
+  "updatedAt": ""
+}

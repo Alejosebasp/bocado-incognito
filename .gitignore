@@ -1,0 +1,16 @@
+# Archivos sensibles, PII, scripts con clave/dirección y entregables privados del anfitrión
+GEMINI.md
+lista.txt
+hashes.txt
+sha256_lineas.sh
+scripts/
+DEPLOY_GITHUB_PAGES.md
+private/
+output/
+*.csv
+.env
+.env.*
+node_modules/
+.DS_Store
+__pycache__/
+*.pyc

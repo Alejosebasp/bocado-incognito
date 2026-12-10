@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "mode": "shared",
+  "edition": "Edición 00 · Génesis",
+  "kdf": "PBKDF2",
+  "hash": "SHA-256",
+  "iterations": 250000,
+  "cipher": "AES-GCM",
+  "totalSeats": 16,
+  "consoleEasterEgg": "Buen intento, observador. La curiosidad es el mejor ingrediente en la Edición 00 de Bocado Incógnito, pero aquí no encontrarás coordenadas ni claves en texto plano: todo el acceso está cifrado con AES-256-GCM. Nos vemos al otro lado del umbral.",
+  "salt": "V17uIz6nTxb4g2bW/+4K9Q==",
+  "iv": "vyqJVsUEQUuPmu83",
+  "ct": "uUvAiwWj5S+Bma//QMBC0BNTjJiGDwT1NreOsWUTimeHYM4xh8CalLOpqPMSzM5BqACU5VvTyctF2+2smDdkZZwXl0kLtbZV4o78rBM7qsXFMVG1elPmoicDU7ES7/pCa3guPE9Tn68H4Z/omJElDZ7GTzkQiDavk7HHTea0oqkTIy7dtIqoR4uBNHikKt+fhlL5++sQ66J5JqMAjlUytRr4urgMTYFjO+nf6EeCNcbU3ffNLNZ4QbmQwe9HkkvljsK66kYP6AeeXd5+ibSwEoVlT4gmkVXE+helYsNg3lHADwVaCVRSNJ76ILoHA5YgEbiuyk8HlYqBlww9nQzjUdIls9AsqHjUF1MYlvQhby6Q3OH2uDiixvycosD3v5hmNbxiMhiW13As3li3OVpN6TiqJ7LLLmH91CraMCRB4+XklnyakAQmK1qVeVD0betIMJ9oFyUQCA8aU7vtSXb3+pTs3FeXGKNnNyz5QtgGnsjWIMG//0EFSWI2q3F9zWvn0pTxO7TxvRmzIPNedRQtOGB6zUtXIQMXyQxs72FvzSux49NA2RsAL3AbCZ3MG/7sy2D2H5mbgJzcuvTZXPKRmds2Ld91AqpL63YTe262765l/MjMh81A8HH6635T70dtd+SQ1JnQtomNw1LTkamaPflVIVh+ttiaC3I1XjqvuKm+Mv5ZRB7qppTjqHkKA/dJesOAOz8KfC9WArNZAvqOzTnt5lIzqNi/PF11mxkaBbhqsYbBDfy2mced5voWiavw+r76Hp7HcMHAOIaX+pKrhOjRTIN4bc4cyFSdhrDzGk8h7xVo6HFCftUCjwAsnkyG510X1YV960FdZQy1rS962pNzE1xSfh4znoj264h3skpfl+tdO2r+kjBSoAwzJPE3jFO6MPktHWAeqiMQHFZAL1JwXPxsx7KvhgRgr8Zuwt2RGg+mzCyLCD25mFyoqowdBKMZHEnHAQq7kHm55+iWckuivNBhdzKcXiRWMo/e4M/xzKuE76z39En+JyJdubn/BKykPpUkTlcIbGfz/F9j+4t187HvTd2S0e2I1PVqsb5dCe/2sspcUu2Kf93JwRsO1NtlRrSagv28tyXNlub5d2srBuvI4vkYm21fQM0jFFdSavW283OgIJ5+3JEr62U7cskGAJMM4tzodlex/YnBxMJXtU7kCrlS85OHHtqxO9bV5ED7gD7tSzitRaQ5R6D3JFHUcwcpqGNAqOa1wwbfLoIpCK1wlR9EUc9ekkwP6V9iM7grgwBf48AZ1Skc5d/KRZfIPO+59ZhGXAeN6HXt7iT0S9E0bP8vXtE+8xRDRdg0Yhu8zBf0J1sfTfUcd6JIDrvk1XTVFMOgWgURGFsdf5KK6E9+92q8TuSHwcohyjc3/6+OgALCYFlviQ=="
+}
