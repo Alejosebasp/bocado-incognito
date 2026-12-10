@@ -1,5 +1,5 @@
 /**
- * Bocado Incógnito · Alquimia y Memoria
+ * Bocado Incógnito · Simulacro Navideño 2026
  * Ruta 1 (/): Protocolo de Desclasificación · Edición 00 (Acceso Encriptado T - 48h).
  */
 

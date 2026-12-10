@@ -1,5 +1,5 @@
 /**
- * Bocado Incógnito · Alquimia y Memoria
+ * Bocado Incógnito · Simulacro Navideño 2026
  * Módulo criptográfico Web Crypto API (AES-256-GCM + PBKDF2-SHA256).
  * Compatible con navegadores modernos (ES Modules) y scripts de verificación en Node.js.
  */

@@ -1,5 +1,5 @@
 /**
- * Bocado Incógnito · Alquimia y Memoria
+ * Bocado Incógnito · Simulacro Navideño 2026
  * Ruta 2 (/genesis/): Bóveda Digital de Miembros Fundadores (Edición 00 - Génesis).
  */
 
@@ -16,7 +16,7 @@ const GALLERY_URL = '../data/gallery.json';
 const DEFAULT_PENDING_GALLERY_MSG =
   'Procesando archivos de la velada... disponible en 48h.';
 const LOCKED_MENU_NOTICE =
-  'El Menú Ver. 1.0.3 se desclasificará automáticamente el 12 de diciembre a las 12:00 horas.';
+  'El Menú Ver. 1.0.3 se desclasificará automáticamente el 12 de diciembre a las 10:00 PM.';
 
 const stageEl = document.getElementById('genesis-stage');
 
@@ -143,7 +143,7 @@ function clearCountdownTimer() {
 
 function formatColombiaTarget(unlockTimestamp) {
   if (Number.isNaN(unlockTimestamp)) {
-    return '12 de diciembre de 2026 · 12:00 PM (COT)';
+    return '12 de diciembre de 2026 · 10:00 PM (COT)';
   }
   try {
     const formattedDate = new Intl.DateTimeFormat('es-CO', {
@@ -160,7 +160,7 @@ function formatColombiaTarget(unlockTimestamp) {
     }).format(new Date(unlockTimestamp));
     return `${formattedDate} · ${formattedTime} (COT)`;
   } catch {
-    return '12 de diciembre de 2026 · 12:00 PM (COT)';
+    return '12 de diciembre de 2026 · 10:00 PM (COT)';
   }
 }
 
@@ -399,7 +399,7 @@ function buildVerifiedGeneralSealCard() {
     el('p', {
       className: 'field__hint',
       textContent:
-        'El expediente del Menú Ver. 1.0.3 permanece sellado hasta el 12 de diciembre a las 12:00 horas. Para verificar tu silla y firma individual antes de la apertura, escanea el código QR de tu tarjeta física o ingresa tu Hash SHA-256.',
+        'El expediente del Menú Ver. 1.0.3 permanece sellado hasta el 12 de diciembre a las 10:00 PM. Para verificar tu silla y firma individual antes de la apertura, escanea el código QR de tu tarjeta física o ingresa tu Hash SHA-256.',
     }),
   ]);
 }
@@ -628,7 +628,7 @@ function buildFounderWelcomeSection(founder, menuData, genesisData) {
         el('span', { className: 'badge', textContent: seatBadgeText }),
         el('h2', {
           className: 'guest-header__name',
-          textContent: `Bienvenido, ${founder.guestName || 'Miembro Fundador'}`,
+          textContent: `Bienvenido/a, ${founder.guestName || 'Miembro Fundador'}`,
         }),
       ]),
       welcomeText
@@ -674,7 +674,7 @@ function buildFounderWelcomeSection(founder, menuData, genesisData) {
       }),
       el('h2', {
         className: 'guest-header__name',
-        textContent: 'Bienvenido a la Bóveda Génesis',
+        textContent: 'Bienvenido/a a la Bóveda Génesis',
       }),
     ]),
     el('p', {
@@ -883,55 +883,6 @@ function buildGallerySection(galleryData) {
   ]);
 }
 
-function buildPrivilegeSection(menuData, founderData, genesisData) {
-  const privilege =
-    menuData?.founderPrivilege ??
-    founderData?.founderPrivilege ??
-    genesisData?.founderPrivilege;
-
-  if (!privilege) return null;
-
-  const details = Array.isArray(privilege.details)
-    ? privilege.details
-    : privilege.details
-      ? [String(privilege.details)]
-      : [];
-
-  return el('section', { className: 'panel panel--accent reveal-enter' }, [
-    privilege.badge
-      ? el('div', { className: 'guest-header' }, [
-          el('span', { className: 'badge', textContent: privilege.badge }),
-        ])
-      : null,
-    el('p', {
-      className: 'panel__eyebrow',
-      textContent: 'PRIVILEGIO DE MIEMBRO FUNDADOR · EDICIÓN 01',
-    }),
-    el('h2', {
-      className: 'panel__heading',
-      textContent: privilege.title || 'Acceso Prioritario Edición 01',
-    }),
-    privilege.summary
-      ? el('p', {
-          className: 'panel__lead',
-          textContent: privilege.summary,
-        })
-      : null,
-    details.length > 0
-      ? el(
-          'ul',
-          { className: 'privilege-list' },
-          details.map((detail) =>
-            el('li', {
-              className: 'privilege-list__item',
-              textContent: detail,
-            })
-          )
-        )
-      : null,
-  ]);
-}
-
 async function renderUnlockedView({ unlockError = '' } = {}) {
   clearCountdownTimer();
   const { genesisData, galleryData } = state;
@@ -994,7 +945,6 @@ async function renderUnlockedView({ unlockError = '' } = {}) {
       buildFounderWelcomeSection(founderData, menuData, genesisData),
       buildDeclassifiedMenuSection(menuData),
       buildGallerySection(galleryData),
-      buildPrivilegeSection(menuData, founderData, genesisData),
     ].filter(Boolean);
 
     stageEl.replaceChildren(el('div', { className: 'stack' }, sections));
